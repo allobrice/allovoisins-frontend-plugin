@@ -1,0 +1,7 @@
+# Stratégie de peer testing par plateforme (P0-P3). À remplir / porter depuis
+# av-tools (peer-testing-strategy-{platform}.yml).
+web:
+  P0: []   # cas bloquants
+  P1: []
+  P2: []
+  P3: []

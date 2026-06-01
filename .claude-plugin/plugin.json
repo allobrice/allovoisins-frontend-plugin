@@ -1,0 +1,8 @@
+{
+  "name": "allovoisins-frontend",
+  "version": "0.1.0",
+  "description": "Métier frontend AlloVoisins : traitement de tickets Jira WEBFRONT et création de features (specs Notion + maquettes Figma). Orchestre frontend-toolkit pour le générique. Frugal en tokens, phases isolées.",
+  "author": "AlloVoisins Frontend",
+  "keywords": ["allovoisins", "jira", "webfront", "feature", "figma", "notion"],
+  "dependencies": ["frontend-toolkit"]
+}

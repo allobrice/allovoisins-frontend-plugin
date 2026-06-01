@@ -1,0 +1,8 @@
+# Config opérationnelle du périmètre front (PAS les faits Jira : ceux-ci vivent
+# dans knowing-av-jira/reference/). À remplir.
+project:
+  key: WEBFRONT
+git:
+  baseBranch:
+    feature: develop      # TODO confirmer la convention réelle
+    hotfix: main          # TODO confirmer
